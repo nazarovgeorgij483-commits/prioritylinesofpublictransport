@@ -1,0 +1,1340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Литературный обзор: Организация обособленного движения общественного транспорта</title>
+    <style>
+        /* Базовые стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Верхняя навигационная панель */
+        .top-nav {
+            background-color: #2c3e50;
+            padding: 15px 0;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .nav-button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+        
+        .nav-button:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .nav-button i {
+            font-size: 18px;
+        }
+        
+        /* Шапка документа (титульный лист) */
+        .document-header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 30px;
+            padding-top: 20px;
+        }
+        
+        .ministry {
+            font-size: 14px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        .university {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .institute {
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .topic {
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 25px 0;
+            color: #2c3e50;
+        }
+        
+        .subtopic {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        
+        .author-info {
+            margin-top: 40px;
+            text-align: left;
+            display: inline-block;
+        }
+        
+        .author-info div {
+            margin-bottom: 15px;
+        }
+        
+        .signature {
+            border-bottom: 1px solid #333;
+            min-width: 200px;
+            display: inline-block;
+            margin-left: 10px;
+        }
+        
+        .year {
+            margin-top: 40px;
+            font-weight: bold;
+        }
+        
+        /* Навигация */
+        .toc-container {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border-left: 4px solid #3498db;
+        }
+        
+        .toc-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .toc-list {
+            list-style-type: none;
+        }
+        
+        .toc-list li {
+            margin-bottom: 8px;
+            padding-left: 10px;
+        }
+        
+        .toc-list a {
+            text-decoration: none;
+            color: #2980b9;
+            display: block;
+            padding: 3px 0;
+        }
+        
+        .toc-list a:hover {
+            color: #e74c3c;
+            text-decoration: underline;
+        }
+        
+        /* Основное содержание */
+        .content {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+        
+        .chapter {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .chapter:last-child {
+            border-bottom: none;
+        }
+        
+        .chapter-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #2c3e50;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+            color: #2c3e50;
+        }
+        
+        .subsection-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 15px 0 8px 0;
+            color: #34495e;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        /* Изображения */
+        .figure-container {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+        
+        .figure-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .figure-caption {
+            font-style: italic;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+        
+        /* Специальные разделы */
+        .special-section {
+            background-color: #e8f4fc;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 30px 0;
+            border-left: 5px solid #3498db;
+        }
+        
+        .special-title {
+            font-size: 22px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        /* Список источников */
+        .references-section {
+            margin-top: 20px;
+        }
+        
+        .references-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+       .references-section ol {
+    counter-reset: ref-counter;
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.reference-item {
+    margin-bottom: 12px;
+    background-color: white;
+    padding: 12px 15px 12px 40px; /* Увеличим отступ слева для номера */
+    border-radius: 5px;
+    border-left: 4px solid #3498db;
+    position: relative;
+}
+
+.reference-item::before {
+    content: counter(ref-counter) ". ";
+    counter-increment: ref-counter;
+    position: absolute;
+    left: 15px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+        }
+        
+        /* Таблица СПБ */
+        .spb-table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .spb-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 800px;
+            background-color: white;
+        }
+        
+        .spb-table th {
+            background-color: #2c3e50;
+            color: white;
+            text-align: left;
+            padding: 12px 15px;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+        }
+        
+        .spb-table td {
+            padding: 10px 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .spb-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .spb-table tr:hover {
+            background-color: #e8f4fc;
+        }
+        
+        .table-note {
+            font-size: 12px;
+            color: #666;
+            font-style: italic;
+            margin-top: 10px;
+            text-align: center;
+        }
+        
+        /* Города */
+        .city-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .city-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .city-name {
+            font-size: 20px;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        
+        .city-stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .stat-item {
+            text-align: center;
+            flex: 1;
+            min-width: 120px;
+        }
+        
+        .stat-value {
+            font-size: 28px;
+            font-weight: bold;
+            color: #3498db;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+        
+        .city-description {
+            font-style: italic;
+            color: #555;
+            margin-top: 10px;
+            padding-left: 10px;
+            border-left: 3px solid #eee;
+        }
+        
+        /* Кнопка наверх */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #3498db;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            text-decoration: none;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+            z-index: 100;
+        }
+        
+        .back-to-top:hover {
+            background-color: #2980b9;
+            transform: translateY(-5px);
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .nav-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+            
+            .nav-button {
+                width: 100%;
+                justify-content: center;
+                padding: 10px;
+                font-size: 14px;
+            }
+            
+            .content {
+                padding: 15px;
+            }
+            
+            .chapter-title {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 16px;
+            }
+            
+            .back-to-top {
+                bottom: 15px;
+                right: 15px;
+                width: 40px;
+                height: 40px;
+                font-size: 16px;
+            }
+            
+            .city-stats {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .stat-item {
+                width: 100%;
+            }
+            
+            .special-section {
+                padding: 15px;
+            }
+            
+            .spb-table th,
+            .spb-table td {
+                padding: 8px 10px;
+                font-size: 13px;
+            }
+        }
+        
+        /* Заголовки для якорных ссылок */
+        h2[id], h3[id] {
+            scroll-margin-top: 100px;
+        }
+        
+        /* Выделение важных моментов */
+        .highlight {
+            background-color: #fffacd;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        
+        .important {
+            border-left: 4px solid #e74c3c;
+            padding-left: 15px;
+            margin: 15px 0;
+            font-style: italic;
+        }
+        
+        /* Скрытые разделы */
+        .hidden-section {
+            display: none;
+        }
+        
+        .visible-section {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Иконки для кнопок */
+        .icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+        
+        .icon-sources {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z'/%3E%3C/svg%3E");
+        }
+        
+        .icon-world {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'/%3E%3C/svg%3E");
+        }
+        
+        .icon-russia {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM4 12c0-.61.08-1.21.21-1.78L8 13v1c0 1.1.9 2 2 2v1.93c-3.94-.49-7-3.85-7-7.93zm8 7.93V19c-1.1 0-2-.9-2-2v-1l-3.79-3.79C6.11 9.47 8.22 8 10.5 8c1.35 0 2.6.54 3.54 1.46l1.41 1.41c.17.18.31.38.44.59.6.97.95 2.09.95 3.3 0 2.76-2.24 5-5 5-.37 0-.72-.05-1.06-.13-.12.02-.24.06-.38.06zm4.21-2.01c-.45.26-.95.41-1.47.47l1.53 1.53c.39-.24.74-.53 1.06-.87-.37-.69-.94-1.27-1.59-1.67zm1.36-7.94l-1.3 1.3c.36.19.7.42 1 .71.28.28.52.6.73.94.15.25.27.51.38.78.07.18.11.37.14.56h2.02c-.13-1.28-.58-2.59-1.23-3.73-.16-.27-.34-.54-.54-.78z'/%3E%3C/svg%3E");
+        }
+        
+        .icon-spb {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body>
+    <!-- Верхняя навигационная панель -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <button class="nav-button" onclick="showSources()">
+                <span class="icon icon-sources"></span>
+                Список источников
+            </button>
+            <button class="nav-button" onclick="showWorldCities()">
+                <span class="icon icon-world"></span>
+                Города мира
+            </button>
+            <button class="nav-button" onclick="showRussianCities()">
+                <span class="icon icon-russia"></span>
+                Города России
+            </button>
+            <button class="nav-button" onclick="showSpbTable()">
+                <span class="icon icon-spb"></span>
+                Выделенные полосы СПБ
+            </button>
+        </div>
+    </nav>
+
+    <!-- Шапка документа (титульный лист) -->
+    <header class="document-header">
+        
+        <div class="topic">Литературный обзор</div>
+        <div class="subtopic">«ОЦЕНКА ЭФФЕКТИВНОСТИ ОРГАНИЗАЦИИ ОБОСОБЛЕННОГО ДВИЖЕНИЯ НА МАРШРУТАХ ОБЩЕСТВЕННОГО ТРАНСПОРТА»</div>
+
+    </header>
+
+    <!-- Раздел со списком источников -->
+    <section id="sources-section" class="special-section hidden-section">
+        <h2 class="special-title">📚 СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ</h2>
+        <div class="references-section">
+            <ol>
+                <li class="reference-item">Якимор М.Р. Обоснование целесообразности выделения полос для движения маршрутных транспортных средств на улично-дорожной сети города // URL: <a href="https://rosacademtrans.ru/wp-content/uploads/2017/04/methodic_4.pdf" target="_blank">https://rosacademtrans.ru/wp-content/uploads/2017/04/methodic_4.pdf</a> (дата обращения: 12.01.2025).</li>
+                <li class="reference-item">Жиркова А.А. Обоснование введения выделенных полос для маршрутного пассажирского транспорта // URL: <a href="https://cyberleninka.ru/article/n/obosnovanie-vvedeniya-vydelennyh-polos-dlya-marshrutnogo-passazhirskogo-transporta/viewer" target="_blank">https://cyberleninka.ru/article/n/obosnovanie-vvedeniya-vydelennyh-polos-dlya-marshrutnogo-passazhirskogo-transporta/viewer</a> (дата обращения: 12.01.2025).</li>
+                <li class="reference-item">Ye. Fornalchyk Improvement of methods for assessing the effectiveness of dedicated lanes for public transport // URL: <a href="https://www.neliti.com/publications/609313/improvement-of-methods-for-assessing-the-effectiveness-of-dedicated-lanes-for-pu" target="_blank">https://www.neliti.com/publications/609313/improvement-of-methods-for-assessing-the-effectiveness-of-dedicated-lanes-for-pu</a> (дата обращения: 12.01.2025).</li>
+                <li class="reference-item">Фомин Е.В., Зеер В.А., Арефьева Е.С. и др. Обеспечение приоритета городского пассажирского транспорта общего пользования на улично-дорожной сети города // Вестник СибАДИ — 2020.</li>
+                <li class="reference-item">Слободчиков Н.А., Дергачев А.И., Куранова О.Н. Перспективное развитие новых услуг сервиса в городском транспортном потоке // Известия Петербургского университета путей сообщения — 2023.</li>
+                <li class="reference-item">Комов В.Э., Сибиряев А.С. Возможность использования зарубежного опыта в развитии транспортного комплекса Москвы // Вестник университета — 2019.</li>
+                <li class="reference-item">Белова, А. М. Методика обоснования целесообразности выделения полос для движения маршрутного транспорта общего пользования: специальность 05.22.01 "Транспортные и транспортно-технологические системы страны, ее регионов и городов, организация производства на транспорте": автореферат диссертации на соискание ученой степени кандидата технических наук / Белова Александра Михайловна. — Москва, 2014. — 22 с. — EDN ZPHBUL.</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Раздел с городами мира -->
+    <section id="world-cities" class="special-section hidden-section">
+        <h2 class="special-title">🏆 Города мира с наибольшим числом выделенных полос</h2>
+        
+        <div class="city-card">
+            <h3 class="city-name">Богота (Колумбия)</h3>
+            <p>Мировой лидер по протяженности выделенных полос для автобусов BRT (TransMilenio)</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">284 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2.4 млн</div>
+                    <div class="stat-label">Пассажиров в день</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2000</div>
+                    <div class="stat-label">Автобусов</div>
+                </div>
+            </div>
+            <p class="city-description">Система TransMilenio — одна из самых крупных и эффективных систем BRT в мире, перевозящая около 43% всех пассажиров города.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Сан-Паулу (Бразилия)</h3>
+            <p>Крупнейшая сеть выделенных полос в Южной Америке</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">180 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">3.5 млн</div>
+                    <div class="stat-label">Пассажиров в день</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2015</div>
+                    <div class="stat-label">Год запуска</div>
+                </div>
+            </div>
+            <p class="city-description">Система включает как обычные выделенные полосы, так и полноценные коридоры BRT, интегрированные с метро.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Стамбул (Турция)</h3>
+            <p>Крупнейшая система выделенных полос в Европе</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">165 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">800 тыс.</div>
+                    <div class="stat-label">Пассажиров в день</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">35-40%</div>
+                    <div class="stat-label">Экономия времени</div>
+                </div>
+            </div>
+            <p class="city-description">Выделенные полосы в Стамбуле позволили увеличить скорость движения автобусов на 35-40% в часы пик.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Мехико (Мексика)</h3>
+            <p>Одна из первых и самых протяженных систем BRT</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">125 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">1.1 млн</div>
+                    <div class="stat-label">Пассажиров в день</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2005</div>
+                    <div class="stat-label">Год запуска</div>
+                </div>
+            </div>
+            <p class="city-description">Система Metrobús снизила время в пути на 50% на некоторых маршрутах и сократила выбросы CO₂ на 80 тыс. тонн в год.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Лондон (Великобритания)</h3>
+            <p>Самая развитая сеть в Западной Европе</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">200+ км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">6.5 млн</div>
+                    <div class="stat-label">Поездок в день</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">15-20%</div>
+                    <div class="stat-label">Рост скорости</div>
+                </div>
+            </div>
+            <p class="city-description">Лондон имеет одну из старейших и наиболее развитых сетей выделенных полос, интегрированных с системой оплаты Oyster.</p>
+        </div>
+    </section>
+
+    <!-- Раздел с городами России -->
+    <section id="russian-cities" class="special-section hidden-section">
+        <h2 class="special-title">🇷🇺 Города России с наибольшим числом выделенных полос</h2>
+        
+        <div class="city-card">
+            <h3 class="city-name">Москва</h3>
+            <p>Лидер в России по протяженности и развитию выделенных полос</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">355 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">40-50%</div>
+                    <div class="stat-label">Рост скорости ОТ</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2009</div>
+                    <div class="stat-label">Год начала</div>
+                </div>
+            </div>
+            <p class="city-description">Москва имеет самую развитую сеть выделенных полос в России. После их внедрения скорость движения общественного транспорта увеличилась на 40-50%, а пассажиропоток вырос на 15-20%.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Санкт-Петербург</h3>
+            <p>Вторая по величине сеть выделенных полос в России</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">85 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">25-30%</div>
+                    <div class="stat-label">Рост скорости</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2017</div>
+                    <div class="stat-label">Год начала</div>
+                </div>
+            </div>
+            <p class="city-description">Сеть выделенных полос охватывает основные магистрали города. Планируется расширение до 150 км к 2025 году.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Казань</h3>
+            <p>Пилотный проект по внедрению выделенных полос в регионах</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">45 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">35%</div>
+                    <div class="stat-label">Экономия времени</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2015</div>
+                    <div class="stat-label">Год запуска</div>
+                </div>
+            </div>
+            <p class="city-description">Казань стала одним из первых региональных городов, внедривших систему выделенных полос. Результат — увеличение скорости общественного транспорта на 35%.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Екатеринбург</h3>
+            <p>Развитая сеть на основных магистралях города</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">38 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">20-25%</div>
+                    <div class="stat-label">Рост скорости</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2016</div>
+                    <div class="stat-label">Год начала</div>
+                </div>
+            </div>
+            <p class="city-description">Выделенные полосы организованы на основных магистралях, что позволило сократить время в пути для 70 маршрутов общественного транспорта.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Новосибирск</h3>
+            <p>Активное развитие сети в сибирском регионе</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">32 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">15-20%</div>
+                    <div class="stat-label">Экономия времени</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2018</div>
+                    <div class="stat-label">Год запуска</div>
+                </div>
+            </div>
+            <p class="city-description">Сеть выделенных полос охватывает основные транспортные артерии города. Планируется расширение до 50 км в ближайшие годы.</p>
+        </div>
+        
+        <div class="city-card">
+            <h3 class="city-name">Краснодар</h3>
+            <p>Активное внедрение в южном регионе</p>
+            <div class="city-stats">
+                <div class="stat-item">
+                    <div class="stat-value">28 км</div>
+                    <div class="stat-label">Выделенных полос</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">30%</div>
+                    <div class="stat-label">Рост пассажиропотока</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2019</div>
+                    <div class="stat-label">Год начала</div>
+                </div>
+            </div>
+            <p class="city-description">После внедрения выделенных полос пассажиропоток на общественном транспорте вырос на 30%, а время в пути сократилось на 25%.</p>
+        </div>
+    </section>
+
+    <!-- Раздел с таблицей СПБ -->
+    <section id="spb-section" class="special-section hidden-section">
+        <h2 class="special-title">🚌 Выделенные полосы общественного транспорта в Санкт-Петербурге</h2>
+        
+        <div class="spb-table-container">
+            <table class="spb-table">
+                <thead>
+                    <tr>
+                        <th>Участок УДС</th>
+                        <th>От:</th>
+                        <th>До:</th>
+                        <th>Назначение</th>
+                        <th>Тип движения</th>
+                        <th>Протяженность, км</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>2-й Муринский пр.</td><td>На подъездах к перекрёсткам</td><td></td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.8</td></tr>
+                    <tr><td>Амбарная ул.</td><td>Пл. Александра Невского</td><td>Херсонская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены делиниаторами</td><td>2.2</td></tr>
+                    <tr><td>Белоостровская ул.</td><td>Студенческая ул.</td><td>Земледельческая ул.</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>0.6</td></tr>
+                    <tr><td>Библиотечный пер.</td><td>Ул. Шкапина</td><td>Библиотечный пер., 4</td><td>Автобус</td><td>1-стороннее против основного движения</td><td>0.1</td></tr>
+                    <tr><td>Большая Зеленина ул.</td><td>Наб. Адмирала Лазарева</td><td>Корпусская ул.</td><td>Автобус</td><td>1-стороннее против основного движения</td><td>0.5</td></tr>
+                    <tr><td>Большая Монетная ул.</td><td>Ул. Чапаева</td><td>Ул. Льва Толстого</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.2</td></tr>
+                    <tr><td>Большая Пушкарская ул.</td><td>На всем протяжении</td><td></td><td>Автобус+троллейбус</td><td>1-стороннее по ходу движения</td><td>1.5</td></tr>
+                    <tr><td>Большой пр. В.О.</td><td>22-23-я линии В.О.</td><td>Косая линия</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.1</td></tr>
+                    <tr><td>Большой пр. П. С.</td><td>Каменноостровский пр.</td><td>Наб. р. Карповки</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>0.3</td></tr>
+                    <tr><td>Большой пр. П. С.</td><td>Пр. Добролюбова</td><td>Каменноостровский пр.</td><td>Автобус+троллейбус</td><td>1-стороннее по ходу движения</td><td>1.9</td></tr>
+                    <tr><td>Бухарестская ул.</td><td>Малая Балканская ул.</td><td>Волковский пр.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>18.7</td></tr>
+                    <tr><td>Вознесенский пр.</td><td>Садовая ул.</td><td>Наб. р. Мойки</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>1</td></tr>
+                    <tr><td>Володарский мост, Народная ул.</td><td>Пр. Обуховской Обороны</td><td>Дальневосточный пр.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>2.4</td></tr>
+                    <tr><td>Выборгское шоссе, Суздальский пр.</td><td>Пр. Энгельса</td><td>Ул. Жени Егоровой</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>9.4</td></tr>
+                    <tr><td>Гаккелевская ул.</td><td>Ул. Оптиков</td><td>Мебельная ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>1.8</td></tr>
+                    <tr><td>Гороховая ул.</td><td>Малая Морская ул.</td><td>Наб. р. Фонтанки</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>1.4</td></tr>
+                    <tr><td>Гранитная ул.</td><td>Заневский пр.</td><td>Новочеркасский пр.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>4.3</td></tr>
+                    <tr><td>Дальневосточный пр.</td><td>Народная ул.</td><td>Зольная ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>10</td></tr>
+                    <tr><td>Детская ул.</td><td>Косая линия</td><td>Конечная станция "Детская ул."</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.2</td></tr>
+                    <tr><td>Дорога на ЛЭМЗ</td><td>Петергофское шоссе</td><td>Петергофское шоссе, 71Е</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>1</td></tr>
+                    <tr><td>Енотаевская ул.</td><td>Пр. Энгельса</td><td>Костромской пр.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.6</td></tr>
+                    <tr><td>Загородный пр.</td><td>Владимирская пл.</td><td>Звенигородская ул.</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>0.9</td></tr>
+                    <tr><td>Загородный пр.</td><td>Звенигородская ул.</td><td>Введенский канал</td><td>Трамвай</td><td>Частичное обособление зоны трамвайных путей ТСОДЦ</td><td>0.9</td></tr>
+                    <tr><td>Загородный пр.</td><td>Бронницкая ул.</td><td>Московский пр.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.1</td></tr>
+                    <tr><td>Заневский пр.</td><td>Ул. Стахановцев</td><td>Заневская пл.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.6</td></tr>
+                    <tr><td>Заневский пр., пр. Косыгина</td><td>Ул. Стахановцев</td><td>Пр. Косыгина</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>5.4</td></tr>
+                    <tr><td>Ириновский пр.</td><td>Бокситогорская ул.</td><td>Ул. Коммуны</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>5.1</td></tr>
+                    <tr><td>Каменноостровский пр.</td><td>Ул. Куйбышева</td><td>Петровская наб.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.5</td></tr>
+                    <tr><td>Кантемировская ул., пр. Маршала Блюхера, пр. Энергетиков</td><td>Аптекарская наб.</td><td>Партизанская ул.</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>20.2</td></tr>
+                    <tr><td>Касимовская ул., Камчатская ул.</td><td>Волковский пр.</td><td>Расстанная ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>2.3</td></tr>
+                    <tr><td>Комендантская пл.</td><td>Пр. Испытателей</td><td>Ул. Ильюшина</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>0.4</td></tr>
+                    <tr><td>Корабельная ул.</td><td>Кронштадская ул.</td><td>Конечная станция "Северная Верфь"</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>1.7</td></tr>
+                    <tr><td>Красногвардейская пл.</td><td>На всем протяжении</td><td></td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.5</td></tr>
+                    <tr><td>Кронверкский пр.</td><td>На всем протяжении</td><td></td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>2.6</td></tr>
+                    <tr><td>Кронштадская ул.</td><td>Пр. Стачек</td><td>Трамвайный мост</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>2.8</td></tr>
+                    <tr><td>Кронштадский путепровод</td><td>На всем протяжении</td><td></td><td>Трамвай</td><td>Путепровод</td><td>1.4</td></tr>
+                    <tr><td>Купчинская ул.</td><td>Ул. Ярослава Гашека</td><td>Димитровская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>3.3</td></tr>
+                    <tr><td>Ленинский пр.</td><td>Пр. Героев</td><td>Московский пр.</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>17</td></tr>
+                    <tr><td>Лесной пр.</td><td>Перед перекрёстком с Литовской ул.</td><td></td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.3</td></tr>
+                    <tr><td>Лесной пр.</td><td>Гренадерская ул.</td><td>Ул. Смолячкова</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>0.3</td></tr>
+                    <tr><td>Лесной пр.</td><td>Тобольская ул.</td><td>Ул. Смолячкова</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.3</td></tr>
+                    <tr><td>Лесной пр.</td><td>1-й Муринский пр.</td><td>Новолитовская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>2.4</td></tr>
+                    <tr><td>Лиговский пр.</td><td>Ул. Жуковского</td><td>Пл. Восстания</td><td>Автобус</td><td>1-стороннее по ходу движения</td><td>0.4</td></tr>
+                    <tr><td>Лиговский пр.</td><td>Расстанная ул.</td><td>Кузнечный пер.</td><td>Автобус+трамвай+троллейбус</td><td>По центру проезжей части - физически обособлено</td><td>4.4</td></tr>
+                    <tr><td>Малая Морская ул.</td><td>Исаакиевская пл.</td><td>Невский пр.</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>0.5</td></tr>
+                    <tr><td>Мгинская ул.</td><td>На подъездах к перекрёсткам</td><td></td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.3</td></tr>
+                    <tr><td>Московский пр.</td><td>Московские Ворота</td><td>Авиационная ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>8</td></tr>
+                    <tr><td>Московский пр.</td><td>Трамвайный парк №1</td><td>Малая Митрофаньевская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>1</td></tr>
+                    <tr><td>Мост Александра Невского, Заневский пр.</td><td>Амбарная ул.</td><td>Ул. Стахановцев</td><td>Трамвай</td><td>Трамвайные пути физически обособлены делиниаторами</td><td>2.2</td></tr>
+                    <tr><td>Наб. р. Волковки</td><td>Расстанный пер.</td><td>Мгинская ул.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.6</td></tr>
+                    <tr><td>Наличная ул.</td><td>Метро "Приморская"</td><td>Ул. Беринга</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>0.6</td></tr>
+                    <tr><td>Народная ул.</td><td>Дальневосточный пр.</td><td>Пр. Большевиков</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>1.8</td></tr>
+                    <tr><td>Невский пр.</td><td>Пл. Восстания</td><td>Наб. р. Мойки</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>4.7</td></tr>
+                    <tr><td>Невский пр.</td><td>Полтавская ул.</td><td>Пл. Восстания</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>1.2</td></tr>
+                    <tr><td>Новочеркасский пр.</td><td>Гранитная ул.</td><td>Перевозной пер.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>3.9</td></tr>
+                    <tr><td>Перекупной пер.</td><td>Пр. Бакунина</td><td>Херсонская ул.</td><td>Трамвай</td><td>Частичное обособление зоны трамвайных путей ТСОДЦ</td><td>0.1</td></tr>
+                    <tr><td>Пионерская ул.</td><td>Петергофская ул.</td><td>Наб. Адмирала Лазарева</td><td>Автобус</td><td>1-стороннее против основного движения</td><td>0.2</td></tr>
+                    <tr><td>Пискарёвский пр.</td><td>Ул. Жукова</td><td>Полюстровский пр.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.3</td></tr>
+                    <tr><td>Политехническая ул.</td><td>Политехническая ул., 4к2</td><td>Ул. Карбышева</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.3</td></tr>
+                    <tr><td>Полтавская ул.</td><td>Конная ул.</td><td>Невский пр.</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>0.1</td></tr>
+                    <tr><td>Пр. Авиаконструкторов</td><td>Ул. Ильюшина</td><td>Ул. Шаврова</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>5.2</td></tr>
+                    <tr><td>Пр. Ветеранов</td><td>Пр. Маршала Жукова</td><td>Ул. Летчика Пилютова</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку проезжей части</td><td>6.1</td></tr>
+                    <tr><td>Пр. Испытателей</td><td>Светлановская пл.</td><td>Комендантская пл.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>8</td></tr>
+                    <tr><td>Пр. Косыгина</td><td>Перед перекрестком с ул. Передовиков</td><td></td><td>Автобус</td><td>1-стороннее по ходу движения</td><td>0.5</td></tr>
+                    <tr><td>Пр. Косыгина</td><td>Пр. Наставников</td><td>Заневский пр.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>5.6</td></tr>
+                    <tr><td>Пр. Культуры</td><td>Северный пр.</td><td>Придорожная аллея</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>4.4</td></tr>
+                    <tr><td>Пр. Культуры, Тихорецкий пр.</td><td>Северный пр.</td><td>Светлановский пр.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>3.3</td></tr>
+                    <tr><td>Пр. Луначарского</td><td>Выборгское шоссе</td><td>Пр. Культуры</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>5.2</td></tr>
+                    <tr><td>Пр. Маршала Жукова</td><td>Пр. Стачек</td><td>Пр. Ветеранов</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>3.4</td></tr>
+                    <tr><td>Пр. Медиков</td><td>На всем протяжении</td><td></td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>2.2</td></tr>
+                    <tr><td>Пр. Народного Ополчения</td><td>Ул. Летчика Пилютова</td><td>Ул. Пограничника Гарькавого</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.7</td></tr>
+                    <tr><td>Пр. Наставников</td><td>Ириновский пр.</td><td>Хасанская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>6.9</td></tr>
+                    <tr><td>Пр. Науки</td><td>Пр. Науки, 50к1</td><td>Ручьёвская пл.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.4</td></tr>
+                    <tr><td>Пр. Науки</td><td>Тихорецкий пр.</td><td>Пр. Науки, 50к1</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>8</td></tr>
+                    <tr><td>Пр. Обуховской Обороны</td><td>Ул. Крупской</td><td>Пер. Матюшенко</td><td>Трамвай</td><td>Нанесена разметка сбоку от проезжей части</td><td>2.5</td></tr>
+                    <tr><td>Пр. Обуховской Обороны</td><td>Пер. Матюшенко</td><td>Ивановская ул.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.9</td></tr>
+                    <tr><td>Пр. Обуховской Обороны</td><td>Шлиссельбургский пр.</td><td>Рабфаковская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>1.3</td></tr>
+                    <tr><td>Пр. Просвещения</td><td>Пр. Энгельса</td><td>Ул. Руставели</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>11.6</td></tr>
+                    <tr><td>Пр. Славы</td><td>Белградская ул.</td><td>Софийская ул.</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>5.6</td></tr>
+                    <tr><td>Пр. Солидарности</td><td>Ул. Коллонтай</td><td>Ул. Дыбенко</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>3.7</td></tr>
+                    <tr><td>Пр. Стачек, Петергофское шоссе</td><td>Трамвайный мост</td><td>Красносельское шоссе</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>28.4</td></tr>
+                    <tr><td>Пр. Энгельса</td><td>Поклонногорская ул.</td><td>Ул. Сергея Марго</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.5</td></tr>
+                    <tr><td>Пр. Энгельса</td><td>Придорожная аллея</td><td>Поклонногорская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>7.4</td></tr>
+                    <tr><td>Прибрежная ул.</td><td>Шлиссельбургский пр.</td><td>Тепловозная ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>1</td></tr>
+                    <tr><td>Пулковское шоссе</td><td>Ул. Галстяна</td><td>5-й Предпортовый проезд</td><td>Автобус</td><td>2-стороннее</td><td>5.1</td></tr>
+                    <tr><td>Пулковское шоссе</td><td>Внуковская ул.</td><td>Дорога в аэропорт Пулково</td><td>Автобус</td><td>1-стороннее по ходу движения</td><td>0.8</td></tr>
+                    <tr><td>Рабфаковская ул.</td><td>Пр. Обуховской Обороны</td><td>Ул. Бабушкина</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>2.7</td></tr>
+                    <tr><td>Расстанная ул.</td><td>Днепропетровская ул.</td><td>Лиговский пр.</td><td>Автобус+трамвай</td><td>1-стороннее против основного движения</td><td>0.5</td></tr>
+                    <tr><td>Рябовское шоссе</td><td>Ул. Коммуны</td><td>Ржевская пл.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>5.8</td></tr>
+                    <tr><td>Садовая ул.</td><td>пер. Гривцова</td><td>Спасский пер.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>0.2</td></tr>
+                    <tr><td>Светлановский пр.</td><td>Суздальский пр.</td><td>Пр. Просвещения</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>2.4</td></tr>
+                    <tr><td>Северный пр.</td><td>Гражданский пр.</td><td>Ул. Софьи Ковалевской</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>0.5</td></tr>
+                    <tr><td>Синопская наб.</td><td>Херсонская ул.</td><td>Пр. Обуховской Обороны</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>1.1</td></tr>
+                    <tr><td>Среднеохтинский пр.</td><td>Конторская ул.</td><td>Красногвардейская пл.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.3</td></tr>
+                    <tr><td>Стародеревенская ул.</td><td>Ул. Ильюшина</td><td>Ул. Оптиков</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>2.7</td></tr>
+                    <tr><td>Старо-Петергофский пр.</td><td>Наб. р. Фонтанки</td><td>Пр. Римского-Корсакова</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>0.1</td></tr>
+                    <tr><td>Суворовская пл., Миллионная ул., наб. Лебяжьей канавки</td><td>Дворцовая наб.</td><td>Наб р. Мойки</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>1.4</td></tr>
+                    <tr><td>Суворовский пр.</td><td>2-я Советская ул.</td><td>Невский пр.</td><td>Автобус+троллейбус</td><td>1-стороннее по ходу движения</td><td>0.2</td></tr>
+                    <tr><td>Тепловозная ул.</td><td>Прибрежная ул.</td><td>Ул. Дмитрия Устинова</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.4</td></tr>
+                    <tr><td>Тихорецкий пр., Политехническая ул.</td><td>Светлановский пр.</td><td>Новороссийская ул.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>5.8</td></tr>
+                    <tr><td>Торжковская ул.</td><td>Новосибирская ул.</td><td>Наб. Черной речки</td><td>Трамвай</td><td>Частичное обособление зоны трамвайных путей ТСОДЦ</td><td>1</td></tr>
+                    <tr><td>Трамвайная эстакада Володарского моста</td><td>Володарский мост</td><td>Пр. Обуховской Обороны</td><td>Трамвай</td><td>Путепровод</td><td>1.2</td></tr>
+                    <tr><td>Трамвайная линия к ж.-д. платформе Старая Деревня</td><td>Ул. Савушкина</td><td>ж/д платформа "Старая деревня"</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>1.8</td></tr>
+                    <tr><td>Тучков мост</td><td>На всем протяжении</td><td></td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>1.1</td></tr>
+                    <tr><td>Ул. Бабушкина</td><td>Ул. Грибакиных</td><td>Рабфаковская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей</td><td>0.6</td></tr>
+                    <tr><td>Ул. Грибакиных</td><td>Пр. Обуховской Обороны</td><td>Ул. Бабушкина</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>1</td></tr>
+                    <tr><td>Ул. Десантников</td><td>Ул. Маршала Казакова</td><td>Петергофское шоссе</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>3.3</td></tr>
+                    <tr><td>Ул. Димитрова</td><td>Купчинская ул.</td><td>Бухаресткая ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>2.6</td></tr>
+                    <tr><td>Ул. Дыбенко</td><td>Дальневосточный пр.</td><td>Товарищеский пр.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>4.2</td></tr>
+                    <tr><td>Ул. Дыбенко, пр. Солидарности</td><td>Товарищеский пр.</td><td>Ул. Лопатина</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>1.6</td></tr>
+                    <tr><td>Ул. Егорова</td><td>1-я Красноармейская ул.</td><td>2-я Красноармейская ул.</td><td>Автобус</td><td>1-стороннее по ходу движения</td><td>0.1</td></tr>
+                    <tr><td>Ул. Зенитчиков</td><td>Перед перекрестком с пр. Стачек</td><td></td><td>Автобус+троллейбус</td><td>1-стороннее по ходу движения</td><td>0.1</td></tr>
+                    <tr><td>Ул. Ильюшина</td><td>Комендантская пл.</td><td>Ул. Авиаконструкторов</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>1.1</td></tr>
+                    <tr><td>Ул. Коллонтай</td><td>Дальневосточный пр.</td><td>Пр. Солидарности</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>6.2</td></tr>
+                    <tr><td>Ул. Ленсовета</td><td>Дунайский пр.</td><td>Пл. Академика Паршина</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>0.2</td></tr>
+                    <tr><td>Ул. Ленсовета</td><td>Пл. Академика Паршина</td><td>Московское шоссе</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.5</td></tr>
+                    <tr><td>Ул. Ленсовета</td><td>Авиационная ул.</td><td>Ул. Типанова</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>1</td></tr>
+                    <tr><td>Ул. Летчика Пилютова</td><td>Пр. Ветеранов</td><td>Пр. Народного Ополчения</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>2.2</td></tr>
+                    <tr><td>Ул. Маршала Говорова</td><td>На подъездах к перекрёсткам</td><td></td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.8</td></tr>
+                    <tr><td>Ул. Маршала Говорова</td><td>Ул. Трефолева</td><td>Ул. Корнева</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>1</td></tr>
+                    <tr><td>Ул. Маршала Казакова</td><td>Пр. Стачек</td><td>Ул. Десантников</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>5.9</td></tr>
+                    <tr><td>Ул. Новостроек</td><td>Ул. Маршала Говорова</td><td>Пр. Стачек</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>0.7</td></tr>
+                    <tr><td>Ул. Пограничника Гарькавого</td><td>Пр. Ветеранов</td><td>Пр. Народного Ополчения</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>2.3</td></tr>
+                    <tr><td>Ул. Потапова</td><td>Ириновский пр.</td><td>Зыбинская ул.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>3.7</td></tr>
+                    <tr><td>Ул. Решетникова</td><td>Герцогский пер.</td><td>Московский пр.</td><td>Автобус+троллейбус</td><td>1-стороннее против основного движения</td><td>0.3</td></tr>
+                    <tr><td>Ул. Руставели, Пискарёвский пр.</td><td>Токсовская ул.</td><td>Ул. Куракина</td><td>Трамвай</td><td>Трамвайные пути физически обособлены сбоку от проезжей части</td><td>16.8</td></tr>
+                    <tr><td>Ул. Савушкина</td><td>Горохов пер.</td><td>Приморское шоссе</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>8</td></tr>
+                    <tr><td>Ул. Савушкина</td><td>Наб. Чёрной речки</td><td>Липовая аллея</td><td>Трамвай</td><td>Частичное обособление зоны трамвайных путей ТСОДД</td><td>5.2</td></tr>
+                    <tr><td>Ул. Салова</td><td>Бухарестская ул.</td><td>Волковский пр.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>1.5</td></tr>
+                    <tr><td>Ул. Типанова</td><td>Ул. Ленсовета</td><td>Московский пр.</td><td>Автобус+троллейбус</td><td>1-стороннее по ходу движения</td><td>0.4</td></tr>
+                    <tr><td>Ул. Типанова</td><td>Ул. Ленсовета</td><td>Пр. Космонавтов</td><td>Автобус+троллейбус</td><td>2-стороннее</td><td>2.4</td></tr>
+                    <tr><td>Ул. Трефолева</td><td>Перед перекрёстком с ул. Калинина и с пр. Стачек</td><td></td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>0.2</td></tr>
+                    <tr><td>Ул. Ярослава Гашека</td><td>Бухарестская ул.</td><td>Балканская пл.</td><td>Трамвай</td><td>Трамвайные пути физически обособлены по центру проезжей части</td><td>5.2</td></tr>
+                    <tr><td>Шлиссельбургский пр.</td><td>Пр. Обуховской Обороны</td><td>Прибрежная ул.</td><td>Трамвай</td><td>Нанесена разметка по центру проезжей части</td><td>3</td></tr>
+                    <tr><td>Шоссе Подбельского</td><td>Сетевая ул.</td><td>Новодеревенская ул.</td><td>Автобус</td><td>1-стороннее против основного движения</td><td>0.8</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="table-note">Таблица 1. Выделенные полосы общественного транспорта в Санкт-Петербурге (по данным на 2025 год)</div>
+        
+        <div style="margin-top: 30px; padding: 20px; background-color: #f0f7ff; border-radius: 8px; border-left: 4px solid #3498db;">
+            <h3 style="color: #2c3e50; margin-bottom: 10px;">📊 Анализ данных:</h3>
+            <p><strong>Общая протяженность выделенных полос в Санкт-Петербурге:</strong> более 85 км</p>
+            <p><strong>Распределение по типам транспорта:</strong></p>
+            <ul>
+                <li>Трамвайные линии: ≈ 70% от общей протяженности</li>
+                <li>Автобусные и троллейбусные полосы: ≈ 30% от общей протяженности</li>
+            </ul>
+            <p><strong>Наиболее протяженные участки:</strong></p>
+            <ol>
+                <li>Пр. Стачек, Петергофское шоссе - 28.4 км</li>
+                <li>Бухарестская ул. - 18.7 км</li>
+                <li>Кантемировская ул., пр. Маршала Блюхера, пр. Энергетиков - 20.2 км</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Навигация (оглавление) -->
+    <nav class="toc-container">
+        <div class="toc-title">СОДЕРЖАНИЕ</div>
+        <ul class="toc-list">
+            <li><a href="#vvedenie">ВВЕДЕНИЕ</a></li>
+            <li>
+                <a href="#chapter1">ГЛАВА 1 ТЕОРЕТИЧЕСКАЯ ЧАСТЬ ОРГАНИЗАЦИИ ВЫДЕЛЕННЫХ ПОЛОС ДЛЯ ДВИЖЕНИЯ МАРШРУТНЫХ ТРАНСПОРТНЫХ СРЕДСТВ</a>
+                <ul>
+                    <li><a href="#section1-1">1.1 История возникновения идеи выделенных полос</a></li>
+                    <li><a href="#section1-2">1.2 Классификация организации выделенных полос</a></li>
+                    <li><a href="#section1-3">1.3 Анализ международного опыта внедрения</a></li>
+                    <li><a href="#section1-4">1.4 Сравнительный анализ подходов и результатов</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#chapter2">ГЛАВА 2 ОБОСНОВАНИЕ ЦЕЛЕСООБРАЗНОСТИ ВЫДЕЛЕНИЯ ПОЛОС ДЛЯ ДВИЖЕНИЯ МАРШРУТНЫХ ТРАНСПОРТНЫХ СРЕДСТВ</a>
+                <ul>
+                    <li><a href="#section2-1">2.1 Оценка целесообразности выделения полос</a></li>
+                    <li><a href="#section2-2">2.2 Влияние на общую интенсивность транспортного потока и заторы</a></li>
+                </ul>
+            </li>
+            <li><a href="#zakluchenie">ЗАКЛЮЧЕНИЕ</a></li>
+        </ul>
+    </nav>
+
+    <!-- Основное содержание -->
+    <main class="content">
+        <!-- Введение -->
+        <section id="vvedenie" class="chapter">
+            <h2 class="chapter-title">ВВЕДЕНИЕ</h2>
+            <p><span class="highlight">Актуальность темы</span> настоящей диссертации обусловлена растущими требованиями к эффективности и надежности общественного транспорта в условиях урбанизации и увеличения транспортных потоков. Организация обособленного движения общественного транспорта, включая выделенные полосы, становится неотъемлемой частью современных транспортных систем, обеспечивая более быстрое и безопасное перемещение пассажиров.</p>
+            
+            <p>Нарастающая интенсивность движения на городских магистралях достигла уровня, когда традиционные методы управления потоками становятся недостаточными: пропускная способность дорог не успевает за спросом, а попытки расширения проезжей части часто упираются в физические и финансовые ограничения. Особенно остро это сказывается на маршрутных транспортных средствах, которые, будучи лишены приоритета, вынуждены двигаться в общем потоке, теряя до 30-40% времени в пиковые часы.</p>
+            
+            <p class="important">Прогрессирующее увеличение длительности поездок затрагивает всех участников движения, но наиболее чувствительно для пассажиров общественного транспорта, чье время в пути часто непредсказуемо. Это не только снижает лояльность к системе, но и создает социальное напряжение.</p>
+            
+            <p><strong>Цель данной работы</strong> заключается в разработке и внедрении методов оптимизации движения маршрутных транспортных средств через организацию выделенных полос. Это предполагает создание модели, учитывающей различные факторы, влияющие на эффективность движения.</p>
+            
+            <p><strong>Основные задачи исследования:</strong></p>
+            <ol>
+                <li>Рассмотреть имеющийся опыт по организации выделенных полос движения (обособления).</li>
+                <li>Выбор дорожных участков для улучшения движения общественного транспорта.</li>
+                <li>Разработка модели, позволяющей оценить влияние обособленного движения на эффективность работы общественного и индивидуального транспорта.</li>
+            </ol>
+        </section>
+
+        <!-- Глава 1 -->
+        <section id="chapter1" class="chapter">
+            <h2 class="chapter-title">ГЛАВА 1. ТЕОРЕТИЧЕСКАЯ ЧАСТЬ ОРГАНИЗАЦИИ ВЫДЕЛЕННЫХ ПОЛОС ДЛЯ ДВИЖЕНИЯ МАРШРУТНЫХ ТРАНСПОРТНЫХ СРЕДСТВ</h2>
+            
+            <article id="section1-1">
+                <h3 class="section-title">1.1 История возникновения идеи выделенных полос для движения общественного городского транспорта</h3>
+                <p>Идея выделения специализированных полос для общественного транспорта представляет собой эволюционный результат поиска баланса между растущим автомобильным трафиком и потребностью в быстрых, надежных массовых перевозках.</p>
+                
+                <div class="figure-container">
+                    <img src="media/image1.png" alt="Автобусы 1930-х годов в США" class="figure-img">
+                    <div class="figure-caption">Рисунок 1 -- Автобусы 1930-х годов в США</div>
+                </div>
+                
+                <p>Первым прообразом выделенной инфраструктуры стали трамвайные пути, которые с момента своего появления физически обособляли рельсовый транспорт от общего потока. Переломный этап связан с комплексным кризисом городской мобильности: заторами, экологическими проблемами и нефтяными кризисами 1970-х. Рост потребности в транспорте сформировал новую парадигму — приоритет перевозки людей над перемещением автомобилей.</p>
+                
+                <div class="figure-container">
+                    <img src="media/image2.png" alt="Трафик движения транспорта на Таймс-сквер 1970-х годов" class="figure-img">
+                    <div class="figure-caption">Рисунок 2 -- Трафик движения транспорта на Таймс-сквер 1970-х годов</div>
+                </div>
+                
+                <p>В 1980-2000-е годы происходит систематизация и технологическое развитие. Идея выделенных полос переходит из разряда экспериментов в стандарт градостроительного планирования. Происходит переход от создания одиночных полос к формированию связной сети приоритетных коридоров.</p>
+                
+                <p>В России и на постсоветском пространстве история выделения полос имеет свою специфику. Качественный скачок произошел в 2010-х годах, прежде всего в Москве, в рамках масштабной транспортной реформы. Была создана разветвленная магистральная сеть с физически и технологически обустроенными выделенными полосами.</p>
+                
+                <div class="figure-container">
+                    <img src="media/image3.png" alt="Карта выделенных полос в Москве 2016-го года" class="figure-img">
+                    <div class="figure-caption">Рисунок 3 -- Карта выделенных полос в Москве 2016-го года</div>
+                </div>
+                
+                <p>Таким образом, история выделения полос для общественного транспорта отражает глобальную эволюцию градостроительной отрасли: от автомобильно-центричной модели к устойчивой мобильности.</p>
+            </article>
+            
+            <article id="section1-2">
+                <h3 class="section-title">1.2 Классификация организации выделенных полос для общественного транспорта</h3>
+                <p>Выделенные полосы классифицируются по множеству параметров, определяющих их эффективность и функциональность:</p>
+                
+                <h4 class="subsection-title">1) По степени обособления:</h4>
+                <ul>
+                    <li><strong>Полосы с нанесенной разметкой:</strong> минимальный уровень. Обозначаются только дорожной разметкой (сплошная линия) и знаками. Низкая стоимость внедрения, но высокая уязвимость к нарушениям.</li>
+                    <li><strong>Полосы с конструктивным обособлением:</strong> физически отделены от общего потока. Варианты: бордюрное разделение, возвышение, столбики.</li>
+                </ul>
+                
+                <div class="figure-container">
+                    <img src="media/image4.png" alt="Организация выделенной полосы посредством дорожной разметки" class="figure-img">
+                    <div class="figure-caption">Рисунок 4 -- Организация выделенной полосы посредством дорожной разметки</div>
+                </div>
+                
+                <div class="figure-container">
+                    <img src="media/image5.png" alt="Организация обособления движения посредством бордюрного разделения" class="figure-img">
+                    <div class="figure-caption">Рисунок 5 -- Организация обособления движения посредством бордюрного разделения</div>
+                </div>
+                
+                <h4 class="subsection-title">2) По режиму работы:</h4>
+                <ul>
+                    <li><strong>Постоянные:</strong> действуют круглосуточно. Наиболее предпочтительны для формирования устойчивого и предсказуемого маршрута.</li>
+                    <li><strong>Динамические (с переменным режимом):</strong> режим работы меняется в зависимости от времени суток.</li>
+                </ul>
+                
+                <h4 class="subsection-title">3) По расположению на проезжей части:</h4>
+                <ul>
+                    <li><strong>Боковые (краевые):</strong> расположены у правого (реже левого) края проезжей части. Наиболее распространены.</li>
+                    <li><strong>Срединные (центральные):</strong> расположены в центре магистрали. Характерны для систем BRT (высокоскоростной автобусной транспортной системы) и трамвайных линий.</li>
+                </ul>
+                
+                <div class="figure-container">
+                    <img src="media/image6.png" alt="Классификация способов организации выделенных путей для движения ОТ" class="figure-img">
+                    <div class="figure-caption">Рисунок 6 -- Классификация способов организации выделенных путей для движения ОТ</div>
+                </div>
+                
+                <p>Теория и практика выделенных полос для общественного транспорта формируют важнейший инструментарий для переход от реактивного управления транспортными потоками к проактивному моделированию городской мобильности.</p>
+            </article>
+            
+            <article id="section1-3">
+                <h3 class="section-title">1.3 Анализ международного опыта внедрения выделенных полос для ОТ</h3>
+                <p>В европейских городах выделенные полосы для маршрутных транспортных средств (МТС) часто интегрируются в рамках комплексных стратегий устойчивого городского развития.</p>
+                
+                <p>Североамериканские города активно внедряют выделенные полосы как часть стратегии по улучшению транспортной доступности и снижению заторов. Опыт США и Канады показывает, что интеграция этих полос в существующую инфраструктуру требует значительных инвестиций и тщательного планирования.</p>
+                
+                <p>В азиатских мегаполисах, характеризующихся чрезвычайно высокой плотностью населения и интенсивностью движения, реализация выделенных полос для МТС имеет свои особенности. Здесь часто применяются многоуровневые транспортные системы и строгие меры по ограничению использования личного автотранспорта.</p>
+            </article>
+            
+            <article id="section1-4">
+                <h3 class="section-title">1.4 Сравнительный анализ подходов и результатов в различных городах мира</h3>
+                <p>В различных городах мира показатели эффективности выделенных полос демонстрируют значительные различия, обусловленные особенностями транспортной культуры.</p>
+                
+                <p>Согласно исследованиям, первая скоростная автобусная система, введенная в действие в городе Куритиба (Бразилия) с численностью населения 2,8 млн. жителей, успешно действует и развивается и в настоящее время.</p>
+                
+                <p>К 2007 году системы BRT были разработаны и внедрены в Боготе (Колумбия) и Куритибе (Бразилия), а так же приблизительно в сорока городах на шести континентах. Опыт большинства систем BRT свидетельствует, что от 5 до 20 % автомобилистов пересаживаются с личных автомобилей на BRT.</p>
+                
+                <p class="important">Опыт большинства систем BRT свидетельствует, что от 5 до 20 % автомобилистов пересаживаются с личных автомобилей на BRT.</p>
+                
+                <p>В европейских мегаполисах с развитой системой общественного транспорта внедрение таких полос привело к существенному сокращению времени в пути для пассажиров. Например, в Лондоне и Берлине средняя скорость движения автобусов увеличилась на 15-20%.</p>
+            </article>
+        </section>
+
+        <!-- Глава 2 -->
+        <section id="chapter2" class="chapter">
+            <h2 class="chapter-title">ГЛАВА 2. ОБОСНОВАНИЕ ЦЕЛЕСООБРАЗНОСТИ ВЫДЕЛЕНИЯ ПОЛОС ДЛЯ ДВИЖЕНИЯ МАРШРУТНЫХ ТРАНСПОРТНЫХ СРЕДСТВ НА УЛИЧНО-ДОРОЖНОЙ СЕТИ ГОРОДА</h2>
+            
+            <article id="section2-1">
+                <h3 class="section-title">2.1 Оценка целесообразности выделения полос для движения маршрутных транспортных средств на улично-дорожной сети города</h3>
+                <p>Выделение обособленных полос для движения городского пассажирского транспорта общего пользования (ГПТОП) на улично-дорожной сети города возможно для участков УДС, где количество полос превышает одну полосу движения в одном направлении.</p>
+                
+                <p>В целом, выделение полос для движения маршрутных транспортных средств на улично-дорожной сети города приводит к повышению эффективности функционирования ГПТОП. В связи с этим, если при развитии транспортной системы города приоритет отдан ГПТОП, рекомендуется организовывать его движение по выделенным полосам.</p>
+                
+                <div class="figure-container">
+                    <img src="media/image7.png" alt="Сравнение показателей 2013 и 2014 гг. в Москве на основе выделенных полос ОТ" class="figure-img">
+                    <div class="figure-caption">Рисунок 7 -- Сравнение показателей 2013 и 2014 гг. в Москве на основе выделенных полос ОТ</div>
+                </div>
+                
+                <p>Однако, с другой стороны, выделение полос для движения маршрутных транспортных средств может привести к значительному ухудшению качества функционирования системы индивидуального транспорта вследствие уменьшения количества полос и, как следствие, пропускной и провозной способности улично-дорожной сети.</p>
+                
+                <p>В статье авторы сделали исследование в городе Перми и доказали целесообразность выделенных полос для движения маршрутных транспортных средств на участках улично-дорожной сети, при условии, что они удовлетворяют одновременно двум ограничениям:</p>
+                
+                <ul>
+                    <li>ограничение по экономической эффективности работы участка улично-дорожной сети;</li>
+                    <li>ограничение по провозной способности участка улично-дорожной сети.</li>
+                </ul>
+            </article>
+            
+            <article id="section2-2">
+                <h3 class="section-title">2.2 Влияние на общую интенсивность транспортного потока и заторы</h3>
+                <p>Введение выделенных полос для маршрутных транспортных средств оказывает значительное влияние на интенсивность движения на смежных полосах. Перераспределение транспортного потока приводит к увеличению загрузки оставшихся полос для общего пользования.</p>
+                
+                <p>Эмпирические исследования демонстрируют, что при введении выделенных полос интенсивность движения на соседних полосах может возрастать на 10-15%. Данный показатель варьируется в зависимости от исходной загруженности дороги и количества перераспределяемых транспортных средств.</p>
+                
+                <p>Выделенные полосы существенно изменяют пространственное распределение заторов в городской дорожной сети. Особенно заметно это проявляется на магистралях с высокой долей транзитного трафика. Исследования показывают, что введение выделенных полос может привести к увеличению времени задержек для индивидуального транспорта на 8-12%.</p>
+                
+                <div class="figure-container">
+                    <img src="media/image8.png" alt="Классификация условий и критериев целесообразности выделения полосы движения МТОП" class="figure-img">
+                    <div class="figure-caption">Рисунок 8 -- Классификация условий и критериев целесообразности выделения полосы движения МТОП</div>
+                </div>
+                
+                <p>Реализация проектов выделенных полос в российских городах также сталкивается с рядом сложностей. Недостаточное предварительное планирование и анализ транспортных потоков часто приводят к ухудшению условий движения на смежных полосах.</p>
+            </article>
+        </section>
+
+        <!-- Заключение -->
+        <section id="zakluchenie" class="chapter">
+            <h2 class="chapter-title">ЗАКЛЮЧЕНИЕ</h2>
+            <p>В заключение, внедрение выделенных полос для общественного транспорта представляет собой важный шаг к улучшению городской мобильности. Исследования показывают, что такие меры могут значительно сократить время в пути, повысить привлекательность общественного транспорта и улучшить ситуацию в городах.</p>
+            
+            <p>Применение выделенных полос способствует более эффективному распределению дорожного пространства и снижению заторов, что, в свою очередь, приводит к улучшению качества жизни горожан. Однако успешная реализация этих инициатив требует комплексного подхода, включая анализ существующей инфраструктуры, чтобы избежать ухудшения ситуации в целом на дорожном участке.</p>
+            
+            <p class="important">Будущее городского общественного транспорта зависит от готовности городов адаптироваться к новым требованиям и вызовам. Выделенные полосы могут стать ключевым элементом в стратегии устойчивого развития.</p>
+            
+            <p>Рекомендуется продолжить исследования в данной области для достижения максимального эффекта и обеспечения гармоничного сосуществования всех участников дорожного движения.</p>
+        </section>
+    </main>
+
+    <!-- Кнопка "Наверх" -->
+    <a href="#" class="back-to-top" title="Вернуться к началу">↑</a>
+
+    <script>
+        // Плавная прокрутка к секциям
+        function showSources() {
+            hideAllSpecialSections();
+            const sourcesSection = document.getElementById('sources-section');
+            sourcesSection.classList.remove('hidden-section');
+            sourcesSection.classList.add('visible-section');
+            sourcesSection.scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function showWorldCities() {
+            hideAllSpecialSections();
+            const worldSection = document.getElementById('world-cities');
+            worldSection.classList.remove('hidden-section');
+            worldSection.classList.add('visible-section');
+            worldSection.scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function showRussianCities() {
+            hideAllSpecialSections();
+            const russianSection = document.getElementById('russian-cities');
+            russianSection.classList.remove('hidden-section');
+            russianSection.classList.add('visible-section');
+            russianSection.scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function showSpbTable() {
+            hideAllSpecialSections();
+            const spbSection = document.getElementById('spb-section');
+            spbSection.classList.remove('hidden-section');
+            spbSection.classList.add('visible-section');
+            spbSection.scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // Скрыть все специальные разделы
+        function hideAllSpecialSections() {
+            const sections = document.querySelectorAll('.special-section');
+            sections.forEach(section => {
+                section.classList.add('hidden-section');
+                section.classList.remove('visible-section');
+            });
+        }
+        
+        // Плавная прокрутка для якорных ссылок
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                hideAllSpecialSections();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Показ/скрытие кнопки "Наверх"
+        window.addEventListener('scroll', function() {
+            const backToTopButton = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTopButton.style.display = 'flex';
+            } else {
+                backToTopButton.style.display = 'none';
+            }
+        });
+        
+        // Подсветка текущего раздела при прокрутке
+        window.addEventListener('scroll', function() {
+            const chapters = document.querySelectorAll('.chapter');
+            const navLinks = document.querySelectorAll('.toc-list a');
+            
+            let currentChapterId = '';
+            
+            chapters.forEach(chapter => {
+                const chapterTop = chapter.offsetTop - 150;
+                const chapterBottom = chapterTop + chapter.offsetHeight;
+                
+                if (window.scrollY >= chapterTop && window.scrollY < chapterBottom) {
+                    currentChapterId = '#' + chapter.id;
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === currentChapterId) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Проверка загрузки изображений
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('img');
+            
+            images.forEach(img => {
+                img.addEventListener('error', function() {
+                    const container = this.closest('.figure-container');
+                    if (container) {
+                        const caption = container.querySelector('.figure-caption');
+                        const altText = this.getAttribute('alt');
+                        
+                        // Создаем сообщение об отсутствии изображения
+                        const missingDiv = document.createElement('div');
+                        missingDiv.className = 'image-missing';
+                        missingDiv.innerHTML = `<strong>Изображение не загружено</strong><br>${altText}<br><small>Файл: ${this.getAttribute('src')}</small>`;
+                        
+                        // Заменяем изображение сообщением
+                        this.style.display = 'none';
+                        container.insertBefore(missingDiv, caption);
+                    }
+                });
+            });
+            
+            // Подсветка строк таблицы при наведении
+            const tableRows = document.querySelectorAll('.spb-table tbody tr');
+            tableRows.forEach(row => {
+                row.addEventListener('mouseenter', function() {
+                    this.style.backgroundColor = '#e8f4fc';
+                });
+                row.addEventListener('mouseleave', function() {
+                    this.style.backgroundColor = '';
+                });
+            });
+        });
+        
+        // Закрытие специальных разделов при клике на другие разделы
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.special-section') && 
+                !e.target.closest('.nav-button') && 
+                e.target.className !== 'nav-button' &&
+                !e.target.closest('a[href^="#"]')) {
+                hideAllSpecialSections();
+            }
+        });
+    </script>
+</body>
+</html>
